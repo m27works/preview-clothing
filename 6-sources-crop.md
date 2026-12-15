@@ -38,8 +38,8 @@ Every photo on the TiE HOUSE store is shot on a model; the store publishes no fl
   - source photo [4](https://cdn.shopify.com/s/files/1/0714/7651/0789/files/3_65023410-d6de-497f-b4da-cb8e692e5067.jpg?v=1783945117) · crop [0.3, 0.14, 0.72, 0.84]
 ## SWEATSHIRTS
 
-- [Regular Fit Sweat Shirt Gray](https://tie-house.com/products/regular-fit-sweat-shirt-gray-29) · 499 EGP · out of stock as checked
-  - source photo [2](https://cdn.shopify.com/s/files/1/0714/7651/0789/files/1Q7A3210.jpg?v=1792669327) · crop [0.2, 0.3, 0.8, 0.83]
+- [Relax Fit Sweat Shirt Gray](https://tie-house.com/products/relax-fit-sweat-shirt-gray-5) · 899 EGP
+  - source photo [3](https://cdn.shopify.com/s/files/1/0714/7651/0789/files/1Q7A0921.jpg?v=1797247008) · crop [0.14, 0.24, 0.86, 0.78]
 - [Regular Fit Sweat Shirt Black](https://tie-house.com/products/regular-fit-sweat-shirt-black-17) · 499 EGP
   - source photo [2](https://cdn.shopify.com/s/files/1/0714/7651/0789/files/00020864.jpg?v=1773722722) · crop [0.2, 0.27, 0.8, 0.76]
 - [Regular Fit Sweat Shirt Green](https://tie-house.com/products/regular-fit-sweat-shirt-green-20) · 499 EGP
